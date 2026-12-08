@@ -1,0 +1,214 @@
+.trip-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+
+    padding: var(--spacing-lg);
+
+    background-color: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+
+    transition:
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.trip-card:hover {
+    border-color: #93C5FD;
+    box-shadow: var(--shadow-md);
+}
+
+/* Card Header */
+
+.trip-card-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.trip-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
+
+    border-radius: var(--radius-md);
+}
+
+.trip-card-id {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-secondary);
+}
+
+/* Seat Status */
+
+.trip-status {
+    margin-left: auto;
+    padding: 4px 12px;
+
+    border-radius: var(--radius-full);
+
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+
+    white-space: nowrap;
+}
+
+.trip-status.available {
+    background-color: #DCFCE7;
+    color: #15803D;
+}
+
+.trip-status.sold-out {
+    background-color: #FEE2E2;
+    color: var(--color-error);
+}
+
+/* Route */
+
+.trip-route {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.trip-location {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.trip-location svg {
+    color: var(--color-text-secondary);
+    flex-shrink: 0;
+}
+
+.trip-location h3 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+}
+
+.trip-location.destination svg {
+    color: var(--color-primary);
+}
+
+.trip-route-line {
+    height: 24px;
+    width: 1px;
+
+    margin-left: 9px;
+
+    border-left: 2px dashed #CBD5E1;
+}
+
+/* Available Seats */
+
+.trip-seats {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+/* Footer */
+
+.trip-card-footer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+
+    margin-top: auto;
+    padding-top: var(--spacing-md);
+
+    border-top: 1px solid var(--color-border);
+}
+
+/* Price */
+
+.trip-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.trip-price-label {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+}
+
+.trip-price-value {
+    color: var(--color-primary);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+}
+
+/* Booking Button */
+
+.trip-book-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+
+    width: 100%;
+    min-height: var(--button-height);
+
+    padding: 10px 16px;
+
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+
+    transition: background-color var(--transition-normal);
+}
+
+.trip-book-button:hover:not(:disabled) {
+    background-color: var(--color-primary-hover);
+}
+
+.trip-book-button:disabled {
+    background-color: var(--color-border);
+    color: var(--color-text-secondary);
+    cursor: not-allowed;
+}
+
+.trip-book-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+    .trip-card {
+        padding: var(--spacing-md);
+        gap: var(--spacing-md);
+    }
+
+    .trip-location h3 {
+        font-size: var(--font-size-base);
+    }
+
+    .trip-price-value {
+        font-size: 22px;
+    }
+}

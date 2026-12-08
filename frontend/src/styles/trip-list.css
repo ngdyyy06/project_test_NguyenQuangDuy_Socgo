@@ -1,0 +1,125 @@
+.trip-list-section {
+    padding: 0 0 var(--spacing-3xl);
+}
+
+.trip-list-container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-lg);
+}
+
+/* Heading */
+
+.trip-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.trip-list-heading h2 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+}
+
+.trip-list-heading p {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.trip-count {
+    padding: 8px 16px;
+
+    background-color: var(--color-primary-light);
+    color: var(--color-primary-hover);
+
+    border-radius: var(--radius-full);
+
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+
+    white-space: nowrap;
+}
+
+/* Trip Grid */
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: var(--spacing-lg);
+}
+
+/* Empty State */
+
+.trip-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: var(--spacing-sm);
+    min-height: 280px;
+
+    padding: var(--spacing-xl);
+
+    background-color: var(--color-surface);
+
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+
+    text-align: center;
+}
+
+.trip-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 72px;
+    height: 72px;
+
+    margin-bottom: var(--spacing-sm);
+
+    background-color: var(--color-background);
+    color: var(--color-text-secondary);
+
+    border-radius: var(--radius-full);
+}
+
+.trip-empty h3 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+}
+
+.trip-empty p {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+/* Responsive */
+
+@media (max-width: 1024px) {
+    .trip-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-list-heading {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .trip-list-container {
+        padding: 0 var(--spacing-md);
+    }
+}

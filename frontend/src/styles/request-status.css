@@ -1,0 +1,35 @@
+.request-status {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    min-height: 280px;
+    padding: var(--spacing-lg);
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    color: var(--color-text-secondary);
+    text-align: center;
+    overflow-wrap: anywhere;
+    font-size: var(--font-size-sm);
+}
+
+.request-error { color: var(--color-error); }
+.booking-card .request-status { min-height: 96px; margin-bottom: var(--spacing-lg); }
+.action-message { margin-bottom: var(--spacing-md); }
+
+.booking-submit-button:disabled,
+.booking-cancel-button:disabled,
+.search-button:disabled,
+.reset-button:disabled {
+    background-color: var(--color-border);
+    border-color: var(--color-border);
+    color: var(--color-text-secondary);
+    cursor: not-allowed;
+}
+
+.booking-field input:disabled,
+.booking-field select:disabled { background: var(--color-background); cursor: not-allowed; }
+.trip-card, .booking-item, .trip-location, .booking-info-row span { min-width: 0; }
+.trip-location h3, .booking-trip-name, .booking-info-row span { overflow-wrap: anywhere; }
